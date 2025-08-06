@@ -1,0 +1,7 @@
+
+/* Lower hero section height to 60vh on phones */
+@media (max-width: 600px) {
+  .hero {
+    height: 60vh !important;
+  }
+}
